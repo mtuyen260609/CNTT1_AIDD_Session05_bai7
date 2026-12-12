@@ -15,3 +15,8 @@ Chưa có lượt bấm trình duyệt trong đợt sửa này. Đánh giá dư�
 | 9 | Phòng rỗng hiển thị đúng: Phòng hiện chưa có lịch đặt. | Phù hợp khi đọc mã: Có thông báo đúng câu yêu cầu | Chưa bấm | Chọn phòng không có lịch |
 | 10 | Màn Lịch theo phòng chỉ đọc; không có nút hoặc yêu cầu mạng thêm, sửa, hủy. | Phù hợp khi đọc mã: Component không có POST/PATCH/DELETE | Chưa bấm | Mở Network khi chọn phòng, kiểm tra không có yêu cầu ghi |
 | 11 | Giữ nguyên hành vi của Phòng họp, Đặt phòng và Lịch của tôi. | Phù hợp khi đọc mã: Không sửa component ba màn cũ | Chưa bấm | Mở Phòng họp, Đặt phòng, Lịch của tôi và thử chức năng |
+
+## Ảnh người nộp bổ sung
+- evidence/5.jpg: màn Lịch theo phòng chọn Phòng Mai, lịch Demo cho khách, Nam, Thứ Ba 15/12, 14:00–15:30. Xác nhận có hiển thị người đặt, ngày và giờ; không thấy nút sửa/hủy trên màn này.
+- evidence/6.jpg: màn Lịch của tôi mở được, có hai thẻ lịch.
+Hai ảnh không chứng minh phòng rỗng, kích thước 375px, lọc lịch hủy hay thử đầy đủ ba màn cũ; giữ các mục đó chưa xác nhận.

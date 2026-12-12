@@ -13,3 +13,5 @@
 
 ## Hội thoại mới
 Đã mở tác vụ “Bài 07 — lời giao mới Lịch theo phòng”, ID 01a26a9f-053a-71f0-9359-59cf19faf451; giao đọc AGENTS.md và thực hiện docs/request.md. Đây là kiểm tra/hoàn thiện bản đã sửa. Tác vụ đang thực hiện, chưa có kết quả bấm thử; không đánh dấu Đạt trước khi kiểm.
+
+Đã xem và bổ sung evidence/5.jpg, evidence/6.jpg do người nộp cung cấp; ghi rõ phạm vi chứng minh trong docs/checklist.md. Không đánh dấu các bước chưa kiểm thành Đạt.
